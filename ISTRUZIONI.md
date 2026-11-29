@@ -33,11 +33,18 @@ Servono circa 5 minuti, da fare una volta sola dal computer.
 «Chiunque» vuol dire che l'indirizzo risponde a tutti, ma senza un codice personale valido
 lo script non mostra né modifica niente.
 
-## 4. Entra dall'iPhone
+   Attenzione: scegli **Chiunque**, non «Chiunque abbia un Account Google».
 
-1. Apri in **Safari** l'indirizzo dell'app (lo trovi nel README).
-2. Inserisci l'URL dello script (punto 3) e il tuo codice personale (punto 2).
-3. Tocca **Condividi → Aggiungi alla schermata Home**.
+## 4. Entra (prima dal computer, poi dall'iPhone)
+
+Copiare a mano URL e codice sull'iPhone è scomodo, quindi conviene passare dal computer:
+
+1. Sul computer apri https://luca-zerosette.github.io/magazzino/
+2. Incolla l'URL dello script (punto 3) e il tuo codice personale (punto 2), poi **Entra**.
+3. Vai in **Altro → Utenti e inviti** e tocca **Link** accanto al tuo nome:
+   è il tuo link personale. Mandatelo (mail, WhatsApp, Note…).
+4. Sull'iPhone apri il link in **Safari**: entri direttamente.
+5. Tocca **Condividi → Aggiungi alla schermata Home**.
 
 ## 5. Invita le altre persone
 
